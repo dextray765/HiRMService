@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Packages that survive deep suspend. -->
+    <string-array name="keep_on_suspend">
+        <item>com.abc.airplay.player</item>
+        <item>com.android.bluetooth</item>
+    </string-array>
+    <!-- Used instead when ro.thirdparty.dhcp=true. -->
+    <string-array name="keep_on_suspend_thirdparty">
+        <item>com.abc.airplay.player</item>
+        <item>com.android.bluetooth</item>
+        <item>com.android.smart.terminal.iptv</item>
+        <item>com.android.smart.terminal.iptv.aidl</item>
+    </string-array>
+</resources>

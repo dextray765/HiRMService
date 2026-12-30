@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Отслеживает активное приложение для управления питанием и памятью.</string>
+    <string name="low_storage_title">Память почти заполнена</string>
+    <string name="low_storage_msg">Освободите место, иначе система может тормозить, а приложения не запускаться.</string>
+    <string name="clean_storage">Приложения</string>
+</resources>

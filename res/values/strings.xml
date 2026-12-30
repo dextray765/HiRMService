@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HiRMService</string>
+    <string name="accessibility_description">Tracks the foreground app for power and memory management.</string>
+    <string name="low_storage_title">Storage is almost full</string>
+    <string name="low_storage_msg">Free up space, otherwise the system may slow down or apps may fail to start.</string>
+    <string name="clean_storage">Manage apps</string>
+</resources>

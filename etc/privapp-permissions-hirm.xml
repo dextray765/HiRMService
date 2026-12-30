@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.hivendor.android.hiRMService">
+        <permission name="android.permission.FORCE_STOP_PACKAGES" />
+        <permission name="android.permission.SET_PROCESS_LIMIT" />
+    </privapp-permissions>
+</permissions>
